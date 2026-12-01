@@ -1,0 +1,134 @@
+{
+  "project_name": "Mahadi Hasan — Cinematic Portfolio",
+  "archetype": "Architectural Precision Meets Neo-Cinematic Dark",
+  "theme": "dark",
+  "colors": {
+    "background": "#0A0A0B",
+    "background_elevated": "#111114",
+    "surface": "#16161A",
+    "surface_subtle": "#1D1D24",
+    "border": "rgba(255, 255, 255, 0.08)",
+    "border_highlight": "rgba(124, 92, 255, 0.35)",
+    "text_primary": "#F4F4F6",
+    "text_muted": "#8E8E9F",
+    "text_dim": "#5A5A6E",
+    "accent_primary": "#7C5CFF",
+    "accent_glow": "rgba(124, 92, 255, 0.28)",
+    "accent_gradient": "linear-gradient(135deg, #7C5CFF 0%, #A993FF 50%, #4E2EDB 100%)",
+    "orb_purple_1": "radial-gradient(circle, rgba(124,92,255,0.22) 0%, rgba(10,10,11,0) 70%)",
+    "orb_purple_2": "radial-gradient(circle, rgba(78,46,219,0.18) 0%, rgba(10,10,11,0) 65%)"
+  },
+  "typography": {
+    "font_heading": "'Space Grotesk', -apple-system, sans-serif",
+    "font_body": "'Inter', -apple-system, sans-serif",
+    "font_mono": "'JetBrains Mono', monospace",
+    "scale": {
+      "hero_title": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight",
+      "card_h3": "text-xl sm:text-2xl font-medium tracking-tight",
+      "eyebrow": "text-xs font-mono uppercase tracking-[0.25em] text-[#7C5CFF]",
+      "body_lg": "text-lg text-[#8E8E9F] leading-relaxed",
+      "body": "text-sm sm:text-base text-[#8E8E9F] leading-relaxed",
+      "caption": "text-xs text-[#5A5A6E] tracking-wide"
+    }
+  },
+  "visual_enhancers": {
+    "grain_overlay": "pointer-events-none fixed inset-0 opacity-[0.035] mix-blend-overlay z-40 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]",
+    "cinematic_vignette": "radial-gradient(circle at 50% 50%, transparent 60%, rgba(5,5,6,0.85) 100%)",
+    "border_glow": "1px solid rgba(124, 92, 255, 0.22)",
+    "magnetic_feel": "spring stiffness 200, damping 15 on hover targets"
+  },
+  "motion_and_interactions": {
+    "cinematic_intro": {
+      "type": "Curtain lift with counter/monogram reveal",
+      "duration": 1.2,
+      "ease": [0.76, 0, 0.24, 1]
+    },
+    "hero_stagger": {
+      "stagger_children": 0.08,
+      "delay": 0.2
+    },
+    "custom_cursor": {
+      "dot_size": "8px electric violet",
+      "ring_size": "36px soft border blur",
+      "hover_scale": "scale-150 with accent text 'VIEW' or 'DRAG'"
+    },
+    "smooth_scroll": "Lenis momentum smooth scrolling integrated seamlessly",
+    "prefers_reduced_motion": "Wrap animations with media query check; fallback to static clean opacity transitions"
+  },
+  "sections_layout": [
+    {
+      "id": "hero",
+      "name": "Kinetic Hero",
+      "description": "Full-screen cinematic intro with floating interactive glow orbs, status badge ('Available for Q2 Projects'), signature headline reveal, magnetic CTA buttons ('View Selected Work' / 'Initiate Contact'), and metrics strip."
+    },
+    {
+      "id": "about",
+      "name": "The Architect Profile",
+      "description": "Asymmetrical two-column grid: Left features dark atmospheric portrait in refined glass frame with verified badge and dynamic coordinates. Right features the narrative bio, design manifesto, and an interactive tool stack grid (Figma, React 19, Tailwind, Framer Motion, TypeScript, Vite, Supabase)."
+    },
+    {
+      "id": "work",
+      "name": "Selected Case Studies",
+      "description": "Large scale cinematic project cards with dual-layer preview, live site tags, interactive tech chips, case study metrics, and direct live external links for Eleven Nation and AEVY Fragrance."
+    },
+    {
+      "id": "services",
+      "name": "Strategic Capabilities",
+      "description": "Bento grid of services: 01. UI/UX Design (Systems, Prototyping, Usability), 02. Frontend Development (React, Motion, Tailwind, Next.js arch), 03. Full Stack Architecture (Supabase, API Design, Performance Optimization)."
+    },
+    {
+      "id": "process",
+      "name": "Execution Timeline",
+      "description": "Horizontal/Vertical connected pathway: 01 Research & Strategy → 02 Design & Motion Prototyping → 03 Engineering & Architecture → 04 Performance & Launch."
+    },
+    {
+      "id": "contact",
+      "name": "Direct Terminal / Contact",
+      "description": "Integrated interactive contact form connected to backend API endpoint with fallback mailto, direct copy-to-clipboard for uimahadihasan@gmail.com, and social presence links (GitHub, LinkedIn, Figma, X)."
+    },
+    {
+      "id": "footer",
+      "name": "Cinematic Outro",
+      "description": "High impact closing signature, 'Designed & Engineered with Precision by Mahadi Hasan', local time indicator, and back to top magnetic scroll trigger."
+    }
+  ],
+  "image_urls": {
+    "profile_portrait": {
+      "category": "About Portrait",
+      "url": "https://images.unsplash.com/photo-1641260774125-04d527b376a5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxkYXJrJTIwbW9vZHklMjBwb3J0cmFpdCUyMG1hbiUyMGRlc2lnbmVyfGVufDB8fHx8MTc5NjE1MTc5M3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Mahadi Hasan - UI/UX Designer & Frontend Developer"
+    },
+    "project_aevy": {
+      "category": "AEVY Fragrance E-Commerce Showcase",
+      "url": "https://images.unsplash.com/photo-1778058505620-6911582e5a9c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBmcmFncmFuY2UlMjBib3R0bGUlMjBkYXJrJTIwbWluaW1hbHxlbnwwfHx8fDE3OTYxNTE3OTN8MA&ixlib=rb-4.1.0&q=85",
+      "domain": "aevyfragrance.shop",
+      "role": "UI/UX Architecture + Headless Frontend",
+      "alt": "AEVY Fragrance Luxury Storefront"
+    },
+    "project_eleven": {
+      "category": "Eleven Nation Streetwear Showcase",
+      "url": "https://images.unsplash.com/photo-1791821926765-cf91d7b367c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxzdHJlZXR3ZWFyJTIwYXBwYXJlbCUyMGRhcmslMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzk2MTUxNzkzfDA&ixlib=rb-4.1.0&q=85",
+      "domain": "elevennation.shop",
+      "role": "Brand Identity, UI/UX System & Web Store",
+      "alt": "Eleven Nation Streetwear E-Commerce"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Load Google Fonts 'Space Grotesk' (400, 500, 600, 700) and 'Inter' (300, 400, 500, 600) in public/index.html and tailwind.config.js.",
+    "Install and integrate Lenis for smooth momentum scrolling with fallback for prefers-reduced-motion.",
+    "Implement the cinematic opening overlay loader that unveils the portfolio with staggering letters/numbers.",
+    "Hero section must include interactive floating orbs with subtle mouse parallax and electric violet (#7C5CFF) ambient glows.",
+    "Add magnetic button physics for primary actions (contact CTA and project preview triggers).",
+    "Keep project data in a separate structured JS file: /app/frontend/src/data/projects.js containing Eleven Nation and AEVY Fragrance with tags, live links, role, metrics, and screenshots.",
+    "Create a custom glowing cursor tracking circle that snaps to interactive elements and expands over project cards with a 'VIEW' badge.",
+    "Working contact form with real-time validation, Sonner toasts for instant feedback, and email integration pointing to uimahadihasan@gmail.com.",
+    "Ensure all buttons, inputs, links, and project cards have data-testid attributes for automated testing."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "color_discipline": "Deep black #0A0A0B dominant background. Off-white #F4F4F6 text. Only one accent color (#7C5CFF). No random rainbow gradients.",
+    "text_sizes": "H1 max text-4xl sm:text-5xl lg:text-6xl. Never text-8xl or text-9xl. Subtitles must stay within 2 steps.",
+    "components": "Custom HTML + Tailwind for creative hero & bento layouts. Use Lucide-react for crisp icons. Use Sonner for toasts.",
+    "testing": "All clickable items and key metrics MUST have semantic data-testid attributes."
+  }
+}
