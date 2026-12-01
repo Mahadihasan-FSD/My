@@ -1,12 +1,11 @@
-import { useCallback, useEffect, useState } from "react";
-import { AnimatePresence, useReducedMotion } from "framer-motion";
+import { useEffect, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import Lenis from "lenis";
 import { Toaster } from "sonner";
 import "@/App.css";
-import { Intro } from "./components/Intro";
 import { Cursor } from "./components/Cursor";
-import { Nav } from "./components/Nav";
-import { Hero } from "./components/sections/Hero";
+import { HomeNav } from "./components/HomeNav";
+import { HomeHero } from "./components/sections/HomeHero";
 import { About } from "./components/sections/About";
 import { Marquee } from "./components/sections/Marquee";
 import { Work } from "./components/sections/Work";
@@ -20,7 +19,11 @@ const prefersReduced = () => typeof window !== "undefined" && window.matchMedia(
 function App() {
   const reduce = useReducedMotion();
   const [introDone, setIntroDone] = useState(prefersReduced);
-  const finishIntro = useCallback(() => setIntroDone(true), []);
+
+  useEffect(() => {
+    const t = setTimeout(() => setIntroDone(true), 450);
+    return () => clearTimeout(t);
+  }, []);
 
   useEffect(() => {
     if (reduce) return undefined;
@@ -33,18 +36,18 @@ function App() {
   }, [reduce]);
 
   useEffect(() => {
-    if (introDone) { window.__lenis?.start(); document.body.style.overflow = ""; }
-    else { window.__lenis?.stop(); document.body.style.overflow = "hidden"; }
+    if (introDone) window.__lenis?.start();
+    else window.__lenis?.stop();
   }, [introDone]);
 
   return (
     <div className="App bg-[#0A0A0B]">
-      <AnimatePresence>{!introDone && <Intro key="intro" onComplete={finishIntro} />}</AnimatePresence>
+      <motion.div aria-hidden data-testid="intro-fade" className="pointer-events-none fixed inset-0 z-[80] bg-black" initial={{ opacity: prefersReduced() ? 0 : 1 }} animate={{ opacity: 0 }} transition={{ duration: 1.4, ease: [0.65, 0, 0.35, 1], delay: 0.15 }} />
       <Cursor />
       <div className="grain" aria-hidden />
-      <Nav ready={introDone} />
+      <HomeNav ready={introDone} />
       <main>
-        <Hero ready={introDone} />
+        <HomeHero ready={introDone} />
         <About />
         <Marquee />
         <Work />

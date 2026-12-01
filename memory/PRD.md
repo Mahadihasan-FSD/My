@@ -13,6 +13,10 @@ User choices: built-in contact form emailing the owner; live-site screenshots fo
 ## Implemented (2026-12-01)
 - Cinematic intro (counter + monogram, curtain lift), kinetic hero (char-stagger mask reveal, 3D mouse tilt, parallax orbs, rotating badge), About, editorial marquee, Work cards (clip-path reveal, parallax, spotlight hover, VIEW cursor), Services bento, Process timeline with scroll-drawn line, Contact form (real email verified 202), Footer. SVG MH favicon, SEO/OG/JSON-LD meta, reduced-motion support.
 
+## Implemented (2026-12-01, iteration 2 — new home hero)
+- Hero rebuilt to match user's reference: MH. nav with active underline, "Available for projects" pill, dark/light theme toggle (saved), wide extra-bold name (Archivo), italic serif headline (Instrument Serif), user portrait (cropped from upload → `public/mahadi-portrait.webp`), drawn/floating blue glow curves, mouse depth, scroll fade+scale, Selected Works slider (counter uses real project count: 01/02), black fade-in on load.
+- Light mode applies site-wide via CSS overrides in index.css; rest of site keeps violet accent.
+
 ## Backlog
 - P1: Real portrait photo, real social links, confirm project tech stacks, absolute OG image URL after domain is known
 - P2: Case study detail pages, admin inbox for messages, Lighthouse tuning pass

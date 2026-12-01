@@ -8,7 +8,51 @@
     --muted: #A1A1B0;
     --violet: #7C5CFF;
     --line: rgba(255, 255, 255, 0.08);
+    --site-bg: #0A0A0B;
+    --h-bg1: #02050D;
+    --h-bg2: #050B1A;
+    --h-ink: #FFFFFF;
+    --h-muted: #9AA4B8;
+    --h-line: rgba(154, 164, 184, 0.22);
+    --blue: #2F7BFF;
+    --blue-deep: #1E5BFF;
 }
+
+html.light {
+    --site-bg: #F3F5FA;
+    --h-bg1: #F5F8FE;
+    --h-bg2: #E4EBF8;
+    --h-ink: #050B1A;
+    --h-muted: #4A5670;
+    --h-line: rgba(5, 11, 26, 0.16);
+}
+
+.font-wide { font-family: 'Archivo', 'Space Grotesk', sans-serif; font-stretch: 125%; font-weight: 900; }
+.font-serif-i { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; }
+.text-blue-grad {
+    background: linear-gradient(180deg, #7FB0FF 0%, #2F7BFF 45%, #1E5BFF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+@keyframes blink { 0%,100% { opacity: 1; box-shadow: 0 0 0 0 rgba(34,197,94,.6); } 50% { opacity: .45; box-shadow: 0 0 0 5px rgba(34,197,94,0); } }
+.blink { animation: blink 1.6s ease-in-out infinite; }
+@keyframes wheel { 0% { transform: translateY(0); opacity: 1; } 100% { transform: translateY(8px); opacity: 0; } }
+.wheel { animation: wheel 1.6s ease-in-out infinite; }
+
+/* light theme overrides for the rest of the site */
+html.light, html.light body { background: #F3F5FA; color: #0B1220; }
+html.light .bg-\[\#0A0A0B\] { background-color: #F3F5FA; }
+html.light .bg-\[\#111114\], html.light .bg-\[\#111114\]\/70 { background-color: #FFFFFF; }
+html.light .bg-\[\#0A0A0B\]\/60 { background-color: rgba(255,255,255,0.75); }
+html.light .text-\[\#F4F4F6\] { color: #0B1220; }
+html.light .text-\[\#A1A1B0\] { color: #4A5670; }
+html.light .border-white\/5, html.light .border-white\/10, html.light .border-white\/15 { border-color: rgba(11,18,32,0.12); }
+html.light .bg-white\/10 { background-color: rgba(11,18,32,0.1); }
+html.light .bg-white\/5 { background-color: rgba(11,18,32,0.04); }
+html.light .divide-white\/10 > :not([hidden]) ~ :not([hidden]) { border-color: rgba(11,18,32,0.12); }
+html.light .text-outline { -webkit-text-stroke-color: rgba(11,18,32,0.4); }
+html.light .grain { opacity: 0.03; }
 
 html { background: var(--bg); }
 html.lenis, html.lenis body { height: auto; }
